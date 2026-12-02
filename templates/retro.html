@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"Kufi";font-weight:400;src:url(file:///home/claude/media/fonts/web/noto-kufi-arabic-arabic-400-normal.woff2)}
+@font-face{font-family:"Kufi";font-weight:700;src:url(file:///home/claude/media/fonts/web/noto-kufi-arabic-arabic-700-normal.woff2)}
+@font-face{font-family:"Kufi";font-weight:800;src:url(file:///home/claude/media/fonts/web/noto-kufi-arabic-arabic-800-normal.woff2)}
+@font-face{font-family:"KufiL";font-weight:400;src:url(file:///home/claude/media/fonts/web/noto-kufi-arabic-latin-400-normal.woff2)}
+@font-face{font-family:"KufiL";font-weight:800;src:url(file:///home/claude/media/fonts/web/noto-kufi-arabic-latin-800-normal.woff2)}
+@font-face{font-family:"VT";src:url(file:///home/claude/media/fonts/web/vt323-latin-400-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1200px;height:675px}
+body{background:#0f7b7b;padding:44px 60px;font-family:"Kufi","KufiL",sans-serif}
+.win{height:100%;background:#c3c3c3;border:4px solid;border-color:#fff #3a3a3a #3a3a3a #fff;display:flex;flex-direction:column}
+.bar{background:#14148a;height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 10px 0 14px;direction:ltr}
+.bar .t{font-family:"VT";color:#fff;font-size:30px}
+.btns{display:flex;gap:6px}
+.btns i{display:block;width:26px;height:24px;background:#c3c3c3;border:3px solid;border-color:#fff #3a3a3a #3a3a3a #fff}
+.body{flex:1;padding:34px 48px 22px;display:flex;flex-direction:column}
+.lbl{font-family:"VT";color:#14148a;font-size:34px;direction:ltr;text-align:right}
+h1{font-weight:800;font-size:56px;line-height:1.35;color:#111;margin-top:10px}
+p.sub{font-size:27px;line-height:1.6;color:#2b2b2b;margin-top:14px;font-weight:400}
+.content{flex:1}
+.foot{border-top:3px solid #8a8a8a;padding-top:10px;display:flex;justify-content:space-between;align-items:center}
+.foot .n{font-weight:700;font-size:24px;color:#111}
+.foot .h{unicode-bidi:isolate;font-family:"VT";font-size:30px;color:#14148a}
+/* extras for chart/timeline cards */
+.stats{display:flex;gap:22px;margin-top:22px}
+.stat{flex:1;background:#dcdcdc;border:3px solid;border-color:#3a3a3a #fff #fff #3a3a3a;padding:14px 16px}
+.stat b{display:block;font-family:"VT";font-size:58px;color:#14148a;direction:ltr;text-align:right;line-height:1}
+.stat > span{font-size:20px;color:#2b2b2b;line-height:1.5;display:block;margin-top:6px}
+.tl{display:flex;gap:14px;margin-top:26px}
+.tl .s{flex:1;background:#dcdcdc;border:3px solid;border-color:#3a3a3a #fff #fff #3a3a3a;padding:12px 14px}
+.tl .s b{font-family:"VT";font-size:46px;color:#14148a;display:block;line-height:1}
+.tl .s > span{font-size:20px;line-height:1.5;color:#2b2b2b;display:block;margin-top:6px}
+</style></head><body>
+<div class="win">
+ <div class="bar"><span class="t">{{TITLE}}</span><div class="btns"><i></i><i></i></div></div>
+ <div class="body">
+  <div class="content">
+   <div class="lbl">{{LABEL}}</div>
+   <h1>{{HEADLINE}}</h1>
+   {{EXTRA}}
+  </div>
+  <div class="foot"><span class="n">فيصل</span><span class="h" dir="ltr">@faisal_sudo</span></div>
+ </div>
+</div>
+</body></html>
